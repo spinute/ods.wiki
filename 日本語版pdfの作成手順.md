@@ -168,3 +168,9 @@ make
 
 参考
 *   [TeX Live - TeX Wiki](https://texwiki.texjp.org/?TeX%20Live)
+
+追記
+ 2020-09-06T22:38:28 新しめの環境だとハマったことについて、メモを置いておきます。
+
+1. python scriptは、`#!/usr/bin/python`になっているので、python3に移行した環境だと、2to3などを使ってpython3で対象のスクリプトを動かすか、python2を使えるように環境整備をする。python2を使える環境でも、shbangは、`#!/usr/bin/python2`にする必要があるかもしれない。お手元の環境を確認してほしい。
+1. inkscape の新しいバージョンは、`--export-pdf`オプションではなく、-o を使うもよう。svgからpdfを生成するときに関係する。
